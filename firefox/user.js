@@ -130,6 +130,8 @@ user_pref("layout.spellcheckDefault", 0);
 user_pref("layout.word_select.eat_space_to_next_word", false);
 user_pref("media.cache_readahead_limit", 3600);
 user_pref("media.cache_resume_threshold", 1800);
+user_pref("media.hardware-video-decoding-vulkan.direct-export.enabled", true);
+user_pref("media.hardware-video-decoding-vulkan.enabled", true);
 user_pref("media.memory_cache_max_size", 65536);
 user_pref("mousewheel.min_line_scroll_amount", 10);
 user_pref("network.auth.subresource-http-auth-allow", 1);

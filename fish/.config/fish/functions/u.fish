@@ -2,7 +2,9 @@ function u
     # if type -q mise
     #     mise up
     # end
-    if type -q pacman
+    if type -q paru
+        sudo paru -Syu
+    else if type -q pacman
         sudo pacman -Syu
     else if type -q xbps-install
         sudo xbps-install -Su
