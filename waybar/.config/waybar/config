@@ -69,9 +69,9 @@
 
     "temperature": {
       "format": "\udb80\ude10  {temperatureC}°C",
-      "hwmon-path": [
-        "/sys/class/hwmon/hwmon3/temp1_input",
-      ],
+      "hwmon-path-abs": "/sys/devices/pci0000:00/0000:00:18.3/hwmon",
+      "input-filename": "temp1_input",
+      "critical-threshold": 90,
       "interval": 1,
       "thermal-zone": 1,
       "tooltip": false
