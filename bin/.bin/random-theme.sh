@@ -25,7 +25,6 @@ while true; do
     echo -e "\n--- Current Theme: ${history[$index]} ---"
     ls -l --color=auto ~
     ls -l --color=auto ~/downloads
-    ufetch
 
     # -n 3 captures arrow escape sequences
     # -p provides a prompt to the user
