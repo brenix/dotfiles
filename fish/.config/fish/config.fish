@@ -69,6 +69,7 @@ status is-interactive; and begin
     alias ll 'ls -l'
     alias mkdir 'mkdir -p'
     alias mv 'mv -iv'
+    alias remove 'pacman -Rnsc'
     alias rm 'rm -I'
     alias sw 'git switch'
     alias usv 'SVDIR=$HOME/.config/service sv'

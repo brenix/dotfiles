@@ -12,28 +12,28 @@ waybar = { src = "waybar.css", dst = "~/.config/waybar/colors.css" }
 
 
 
-/* detected luminance: 51574 (dark theme) */
+/* detected luminance: 35992 (dark theme) */
 
 
 /* --- DARK THEME --- */
-@define-color background #272C36;
-@define-color foreground #ECEFF4;
+@define-color background #1E1C2E;
+@define-color foreground #E0DEF4;
 
 
-@define-color cursor #D8DEE9;
-@define-color color0  #3B4252;
-@define-color color1  #BF616A;
-@define-color color2  #A3BE8C;
-@define-color color3  #EBCB8B;
-@define-color color4  #81A1C1;
-@define-color color5  #B48EAD;
-@define-color color6  #88C0D0;
-@define-color color7  #E5E9F0;
-@define-color color8  #4C566A;
-@define-color color9  #BF616A;
-@define-color color10 #A3BE8C;
-@define-color color11 #EBCB8B;
-@define-color color12 #81A1C1;
-@define-color color13 #B48EAD;
-@define-color color14 #8FBCBB;
-@define-color color15 #ECEFF4;
+@define-color cursor #E0DEF4;
+@define-color color0  #393552;
+@define-color color1  #EB6F92;
+@define-color color2  #9CCFD8;
+@define-color color3  #F6C177;
+@define-color color4  #3E8FB0;
+@define-color color5  #C4A7E7;
+@define-color color6  #EA9A97;
+@define-color color7  #E0DEF4;
+@define-color color8  #6E6A86;
+@define-color color9  #EB6F92;
+@define-color color10 #9CCFD8;
+@define-color color11 #F6C177;
+@define-color color12 #3E8FB0;
+@define-color color13 #C4A7E7;
+@define-color color14 #EA9A97;
+@define-color color15 #E0DEF4;
