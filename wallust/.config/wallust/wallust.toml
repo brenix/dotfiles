@@ -49,3 +49,4 @@ dunst = { src = 'dunstrc', dst = '~/.config/dunst/dunstrc' }
 mango = { src = 'mango.conf', dst = '~/.config/mango/colors.conf' }
 ghostty = { src = 'ghostty', dst = '~/.config/ghostty/themes/wallust' }
 spotify-player = { src = 'spotify-player.toml', dst = '~/.config/spotify-player/theme.toml' }
+luciole = { src = 'luciole.toml', dst = '~/.config/luciole/colors.toml' }

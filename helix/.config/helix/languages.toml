@@ -59,9 +59,6 @@ unit = "\t"
 name = "json"
 auto-format = true
 
-[language.formatter]
-command = "fixjson"
-
 [[language]]
 name = "markdown"
 auto-format = true
